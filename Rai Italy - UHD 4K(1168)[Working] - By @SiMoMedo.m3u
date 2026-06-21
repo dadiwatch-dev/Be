@@ -1,0 +1,2337 @@
+#EXTM3U
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:1C:06:DA&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:CC:C2:D2&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B3:2F:1A&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:29:8C:55&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:FB:4E:A2&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B4:AF:69&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:B6:E2:FF&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:28:DC&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:BB:F9:2F&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:96:6F&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.139/play/live.php?mac=00:1A:79:00:3B:7B&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:AD:28&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:B5:53:91&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.39/play/live.php?mac=00:1B:79:F9:04:90&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:00:1C:E9&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:04:04:80&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:64:C2:41&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:01:65:3E&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:00:20:42&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:D4:72:7B&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B5:AD:28&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:99:8E:87&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:C3:C0:F9&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:73:42:4B&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:CC:C2:D2&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B4:F3:87&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B5:49:6B&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:74:DE&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:0C:26:4B&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:99:8E:87&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:76:53:9B&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:CB:5F:25&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:BF:45:E3&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B5:4C:AE&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B4:AF:69&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:7E:40:CE&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:E7:0F:65&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:E7:94:8A&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:37:FD&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:00:18:59&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:03:B4:AC&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D5:5D:8D&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:D4:72:7B&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:BB:F9:2F&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:74:DE&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:90:DF&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:7B:F8:DC&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:FB:60:33&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:39:54&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:C3:C0:F9&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:C4:75:7F&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:40:40:AC&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:08:4E:D8&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:B8:6A:A6&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:79:AB:6D&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:31:1D&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B6:F1:74&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:37:FD&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:C9:9D:4E&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:32:C3:F5&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1B:79:F9:62:A6&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:B4:EF:E8&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B6:C4:AA&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=00:1A:79:00:3A:AE&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:00:24:DB&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:08:4C:2E&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:08:4E:D8&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:7E:40:CE&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:26:C6&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:00:1D:F4&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:24:7A:C0&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B4:AF:01&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:99:8E:87&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:E5:C3:CA&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:79:AB:6D&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:43:BC:A5&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:45:84&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:32:C4:A3&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:18:17:D5&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:B5:49:6C&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:96:6F&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B4:AF:01&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:6C:71:45&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:40:40:AC&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:92:ED&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:3C:C3&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:24:76:F8&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:AA:3B:F4&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:BC:92:ED&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:08:B0:B4&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:25:4E:4A&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:B5:AD:28&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:A6:D8:F8&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:92:ED&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:BF:9E:25&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:04:04:80&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:43:BC:A5&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:C4:75:7F&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=00:1A:79:B8:6A:A6&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:C5:72:1E&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:7F:BE:8B&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:D8:AC:67&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:08:4D:55&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:D2:B9:31&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:08:4D:55&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:1C:09:58&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:54:39:7D&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:92:ED&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B5:AD:28&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:77:5D:F1&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D2:B9:31&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:56:02:A1&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:F1:AB:29&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:FB:51:24&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:B2:A0:62&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:13:05:A8&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:2C:3C&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:BE:71:6B&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:AD:28&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:77:5D:F1&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:45:58:1C&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:C0:51:9A&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:13:05:A8&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1B:79:19:71:77&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:31:1D&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=00:1A:79:C4:7E:5A&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:E5:C3:CA&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:80:9E:DB&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:C9:9D:4E&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:03:AB:67&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:03:B1:4F&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:AA:3B:F4&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:D4:72:7B&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.139/play/live.php?mac=00:1A:79:00:3A:FA&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:D8:AC:67&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:00:2B:0B&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:99:8E&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:A1:FA:25&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:1C:09:58&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:91:B3:2F&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:7E:77:5D&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:10:71:96&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:B6:F1:74&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D2:2D:27&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:1C:09:58&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:3C:C3&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:28:DC&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:24:7A:C0&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:00:1C:E9&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:B9:A8:8C&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:BC:92:ED&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:34:62:66&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:03:AB:67&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:7E:40:CE&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:B9:FD:22&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:03:84:60&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:00:22:F7&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:B9:FD:22&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:54:AA:31&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:00:22:F7&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B6:5F:5E&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:B6:C4:CC&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:B4:EF:E8&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:91:B3:2F&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:6B:A3:94&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:08:4C:2E&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B6:C1:BA&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:A2:59:69&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=00:1A:79:00:3A:FA&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:08:4C:2E&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B6:DD:6F&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:E5:C3:CA&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:96:6F&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BF:AD:4F&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:6F:5B:8F&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:76:74:2E&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:B6:E6:D4&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:0B:C3:7B&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:73:42:4B&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:24:76:F8&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:45:84&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:08:4D:55&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:90:DF&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:54:39:7D&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:28:DC&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:BE:71:6B&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:3C:C3&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B6:C8:C3&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B5:6C:66&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:BC:92:ED&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:FB:60:33&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:7B:F8:DC&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:C9:9D:4E&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:A6:D8:F8&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:2C:3C&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:56:02:A1&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:25:4E:4A&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:C5:72:1E&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1B:79:47:6A:A7&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:96:6F&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:37:FD&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:BF:AD:4F&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:24:7A:C0&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.139/play/live.php?mac=00:1B:79:20:1B:4C&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:18:17:D5&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=00:1A:79:7A:9A:32&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:FB:4E:A2&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:B4:EC:C2&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:03:AB:67&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:AA:3B:F4&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:F1:AB:29&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:01:65:DC&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:10:71:96&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:9C:3E:67&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:BA:97:9A&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:08:B0:B4&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:02:3A:95&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:F1:AB:29&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BF:AD:4F&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:A1:F8:D5&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.139/play/live.php?mac=00:1A:79:E2:03:53&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:77:5D:F1&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:00:2B:0B&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:28:DC&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:C7:E4:EC&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B6:5F:5E&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:79:E3:90&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:BF:9E:25&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:74:DE&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:E7:0F:65&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:BF:45:E3&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:0C:26:4B&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:B6:5F:F0&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:F1:AB:29&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:BA:97:9A&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:23:25:35&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:74:DE&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:B4:EC:96&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B6:5F:5E&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:23:7F:D7&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=00:1A:79:E2:03:53&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:43:BC:A5&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:B4:F3:87&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:C7:0F:E0&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:9C:3E:67&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:25:4E:4A&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:90:DF&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:29:8C:55&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:73:42:4B&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:B2:A0:62&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:99:8E:87&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:24:7A:C0&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:B3:A7:01&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:01:90:A2&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B8:6A:A6&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:99:8E&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:98:4F:AB&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:2C:01:21&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:00:23:E6&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:23:7F:D7&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:40:40:AC&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:0E:A6&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:5E:F7:47&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:02:3A:95&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B3:10:FF&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:34:62:66&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:E7:0F:65&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1B:79:47:6A:A7&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B7:85:59&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1B:79:F9:04:90&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:6C:71:45&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:32:39:35&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:BB:37:6A&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:39:54&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D5:5D:8D&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:45:84&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:BF:AD:4F&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:08:4E:D8&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:FB:79:93&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B2:80:57&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:4A:5C:4E&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:FB:67:C6&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:00:1C:6D&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:32:C4:16&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:C6:E9:A3&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:7B:F8:DC&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:99:8E:87&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:BB:F9:2F&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:D8:AC:67&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:7B:F8:DC&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.139/play/live.php?mac=00:1A:79:00:3A:AE&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:B6:48:3A&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:00:18:F4&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:B8:6A:A6&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:9C:3E:67&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B3:2F:1A&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:73:42:4B&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.139/play/live.php?mac=00:1A:79:00:3A:FA&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:52:75:96&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:C4:75:7F&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:AA:3B:F4&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:D8:AC:67&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:B9:FD:22&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:43:BC:A5&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:B5:53:91&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:08:4E:D8&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.139/play/live.php?mac=00:1A:79:E2:03:53&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:45:84&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:98:4F:AB&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:00:1C:6D&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:32:C3:F5&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.188/play/live.php?mac=00:1A:79:00:24:DB&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:02:3A:95&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:25:4E:4A&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:28:92&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:C0:51:9A&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:6F:5B:8F&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:C3:C0:F9&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:D8:AC:67&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:E7:0F:65&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:B4:AF:01&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:A6:D8:F8&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:56:02:A1&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:0B:C3:7B&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:01:90:A2&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:B6:DD:6F&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:80:9E:DB&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:B6:48:3A&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=00:1A:79:7E:40:CE&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:00:1E:10&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:A1:E5:D8&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:FB:60:33&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:37:FD&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:02:3A:95&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:B9:A8:8C&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:BC:92:ED&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:90:DF&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:AF:37:5C&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:7E:96:84&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:79:AB:6D&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:B6:E0:5E&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.139/play/live.php?mac=00:1A:79:E2:03:53&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B5:49:6B&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B2:80:57&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:01:15:E9&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:AC:B6:82&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:00:31:11&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:7E:40:CE&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.139/play/live.php?mac=00:1A:79:00:3A:FA&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:BE:71:6B&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:6B:B1:65&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:83:FA:11&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:C9:9D:4E&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D2:2D:27&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:08:4C:2E&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:7E:40:CE&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1B:79:19:71:77&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1B:79:03:17:77&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:C5:72:1E&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:03:81:2F&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:B8:6A:A6&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:25:4E:4A&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:E4:BC:CB&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=A0:BB:3E:DE:5E:C6&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:D5:5D:8D&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:F1:AB:29&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:96:6F&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:BB:F9:2F&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.139/play/live.php?mac=00:1A:79:B0:AB:CF&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:01:65:DC&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:3C:B4:05&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:CC:C2:D2&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.189/play/live.php?mac=A0:BB:3E:00:18:25&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:32:C3:F5&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:24:7A:F7&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B6:5F:F0&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:04:A6:66&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:E7:0F:65&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:4D:33:A7&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:24:76:F8&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:7E:77:5D&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:FB:79:93&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:08:B0:B4&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:91:B3:2F&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:B9:FD:22&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:B8:6A:A6&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:C9:9D:4E&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B6:2A:59&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:23:7F:D7&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1B:79:47:6A:A7&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B6:C5:68&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:01:65:3E&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:A1:FA:25&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:00:3A:B6&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:74:DE&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:00:22:F7&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:96:6F&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:C0:51:9A&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:08:4D:55&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:A1:F8:D5&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:C2:78:C5&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:AA:3B:F4&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:23:7F:D7&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:6D:8E:34&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:AC:86:B6&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:3D:F3:AC&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B7:85:59&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:73:42:4B&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:25:4E:4A&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:02:3A:95&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:FB:4E:A2&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:25:4E:4A&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:6D:8E:34&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:9F:6F&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:CB:88:BA&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:00:1E:10&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:6B:B1:65&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:B5:AD:28&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:13:05:A8&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:31:1D&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:54:39:7D&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:E7:94:8A&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:25:4E:4A&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:BC:92:ED&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:73:16:0E&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:73:42:4B&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:80:9E:DB&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:99:8E&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:D8:AC:67&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:C0:51:9A&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:AD:28&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:B2:A0:62&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:9F:6F&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:BC:92:ED&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:C9:9D:4E&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:D0:90:5F&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:45:84&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:29:8C:55&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:B6:DD:6F&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:91:B3:2F&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=00:1A:79:E2:03:53&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:6D:8E:34&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:45:58:1C&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:FB:51:24&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:00:1D:F4&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:0C:26:4B&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:24:76:F8&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:6B:B1:65&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:85:5C:6E&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:00:1F:B4&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:73:42:4B&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:37:FD&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B6:5F:5E&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:80:9E:DB&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:C9:9D:4E&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:7E:2F:ED&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B6:C7:9C&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:37:FD&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:34:62:66&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:45:84&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:08:B0:B4&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:A0:2F:AD&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:E7:0F:65&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:77:D9:69&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:BF:9E:25&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:6C:71:45&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:C5:72:1E&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:34:62:66&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:04:04:80&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:BF:9E:25&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:80:9E:DB&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:7B:F8:DC&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B8:6A:A6&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:BC:90:A4&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:BC:92:ED&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:08:4E:D8&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:C4:7E:5A&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:AA:3B:F4&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:10:71:96&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:C3:88:1E&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:FB:67:C6&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:08:4C:2E&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=00:1A:79:BF:9E:25&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:C5:72:1E&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:7E:77:5D&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:74:AB:67&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:B9:A8:8C&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:90:DF&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B6:C8:C3&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:90:DF&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:C4:75:7F&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:BB:F9:2F&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=00:1B:79:20:1B:4C&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:AD:28&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:CB:38:8A&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:A5:9A:96&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:31:1D&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:C4:7E:5A&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:B8:6A:A6&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:34:62:66&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:6C:71:45&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:13:05:A8&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:77:B8:89&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:74:AB:67&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D5:5D:8D&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:0C:26:4B&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:0E:A6&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:94:92:71&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:73:42:4B&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:E7:0F:65&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:B5:6C:66&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B8:6A:A6&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:FB:60:33&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:FB:79:93&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:BC:92:ED&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:A1:F8:D5&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:43:BC:A5&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:77:5D:F1&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:08:B0:B4&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B5:AD:28&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:B6:E0:5E&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:00:3A:B6&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:79:E3:90&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:B6:E6:CC&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.139/play/live.php?mac=00:1A:79:94:7A:6D&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:0E:A6&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B3:10:FF&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:37:FD&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:00:14:DA&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:B6:C5:60&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:C0:51:9A&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:CC:C2:D2&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:B6:C1:BA&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:B2:A0:62&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:E7:94:8A&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:C5:72:1E&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:00:14:DA&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:CB:5F:25&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:9C:3E:67&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:73:7B:1C&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:6B:A3:94&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:24:7B:00&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D2:B9:31&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:9C:3E:67&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:A5:9A:96&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:25:4E:4A&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:C2:78:C5&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1B:79:19:71:77&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.188/play/live.php?mac=00:1A:79:00:24:DB&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:00:1C:E9&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:03:83:35&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:CB:5F:25&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:6B:B1:65&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:74:DE&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:B6:7D:CF&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:24:7A:C0&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:01:15:E9&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:01:65:DC&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:AD:28&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:FB:4E:A2&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:2D:A1:C4&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:43:BC:A5&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:45:58:1C&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:2D:A1:C4&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:E5:C3:CA&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:B8:6A:A6&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:A1:F8:D5&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:74:DE&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:E7:0F:65&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:6B:B1:65&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.139/play/live.php?mac=00:1B:79:20:1B:4C&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:2D:A1:C4&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:C1:54:6D&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=00:1A:79:B0:AB:CF&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:3C:C3&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:80:9E:DB&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:B4:EF:E8&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:00:24:57&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:B6:48:3A&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:03:81:2F&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:00:1C:6D&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:3C:C3&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:C5:72:1E&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:23:25:35&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=00:1A:79:73:7B:1C&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:D4:72:7B&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:BB:37:6A&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:45:58:1C&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:B2:80:57&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:D4:72:7B&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:37:FD&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D2:B9:31&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:D5:5D:8D&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:08:B0:B4&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:6B:B1:65&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:5E:F7:47&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B3:10:FF&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:D5:5D:8D&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:6B:A3:94&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:01:68:C7&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.139/play/live.php?mac=00:1A:79:E2:03:53&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=00:1A:79:73:42:4B&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:B3:2F:1A&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:56:02:A1&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:03:81:2F&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:03:B4:AC&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=00:1A:79:41:52:60&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:83:3C:FE&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:05:E3:AA&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:03:81:2F&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:B2:A0:62&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B6:5F:F0&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B6:C7:9C&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=00:1A:79:09:CB:D7&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:BE:71:6B&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:31:1D&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:08:4D:55&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:7E:40:CE&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:73:51:CF&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:73:16:0E&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:6D:8E:34&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:FB:51:24&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:3C:B4:05&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:B6:E6:CC&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:18:17:D5&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:C5:72:1E&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:32:C3:F5&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:13:05:A8&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:56:02:A1&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:91:B3:2F&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:BC:92:ED&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:7E:77:5D&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:B4:EC:96&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:7E:40:CE&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B5:6C:66&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:24:98:BD&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:08:4C:2E&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1B:79:F9:04:90&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:73:42:4B&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:D4:72:7B&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:9F:6F&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:A6:D8:F8&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:E5:C3:CA&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BF:AD:4F&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:31:33:39&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:C7:E4:EC&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:03:AB:67&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:B5:49:6C&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:39:54&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:B6:5F:5E&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:B6:C5:48&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:98:4F:AB&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:99:8E:87&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:D8:AC:67&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:B9:A8:8C&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:3A:AF&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=A0:BB:3E:04:A4:CF&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B6:C5:60&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B6:C1:BA&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:B3:2F:1A&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:00:23:E6&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:BF:45:E3&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:00:23:22&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B8:6A:A6&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B6:C4:AA&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:54:39:7D&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:37:FD&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:B6:5F:F0&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:6D:8E:34&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D5:5D:8D&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:3A:AF&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:1C:09:58&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:E7:94:8A&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:04:04:80&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:FB:67:C6&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:FB:79:93&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:03:81:2F&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:CC:C2:D2&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:34:62:66&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=00:1A:79:62:64:37&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:E5:C3:CA&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:96:6F&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:85:5C:6E&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.139/play/live.php?mac=00:1A:79:B0:AB:CF&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:B6:C8:BD&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B6:2A:59&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:B6:48:3A&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B4:AF:69&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:7E:77:5D&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:C2:78:C5&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B4:AF:01&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:37:FD&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:B6:E6:CC&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:CC:C2:D2&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:39:54&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:18:17:D5&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:98:4F:AB&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:BB:37:6A&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:10:71:96&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B6:48:35&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.139/play/live.php?mac=00:1A:79:7E:96:84&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:73:42:4B&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B6:F1:74&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:23:7F:D7&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:C0:9F:89&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=00:1A:79:B6:C8:9A&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:BB:F9:2F&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:B5:6C:66&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B4:AF:69&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:00:26:C6&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:04:A6:66&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:99:8E&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:08:4D:55&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:A1:FA:25&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:A1:E5:D8&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:D5:5D:8D&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:FB:67:C6&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:6B:B1:65&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:CB:5F:25&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:FB:67:C6&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:B4:AF:01&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:C3:C0:F9&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:00:20:42&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:4A:5C:4E&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:25:4E:4A&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:4D:33:A7&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:37:FD&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D5:5D:8D&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=00:1B:79:20:1B:4C&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:0C:26:4B&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:91:6F:1A&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:31:1D&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:56:02:A1&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:73:16:0E&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:92:ED&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:CB:5F:25&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:94:92:71&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:8F:FB:5B&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:23:25:35&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:B6:C8:BD&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:91:B3:2F&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B5:6C:66&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:B4:EC:C2&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:37:FD&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:32:C3:F5&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:25:4E:4A&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:37:FD&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:BF:45:E3&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:01:65:DC&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:CC:C2:D2&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:31:1D&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:99:8E:87&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B6:C5:68&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:73:16:0E&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1B:79:19:71:77&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:2D:A1:C4&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:94:92:71&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:05:E3:AA&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:9F:6F&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:03:81:2F&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1B:79:47:6A:A7&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1B:79:F9:62:A6&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:92:ED&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.139/play/live.php?mac=00:1A:79:00:3A:FA&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D2:2D:27&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:7E:40:CE&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:3C:B4:05&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:00:1D:F4&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:A6:D8:F8&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:92:ED&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:B8:6A:A6&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B3:10:FF&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:04:A6:66&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:39:54&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B6:C5:68&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:BB:F9:2F&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:91:B3:2F&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:79:E3:90&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:10:71:96&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:99:8E&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:B8:6A:A6&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:A6:D8:F8&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:C2:78:C5&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:0E:A6&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B6:48:35&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:24:7A:C0&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:25:4E:4A&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:73:16:0E&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:04:A6:66&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:73:16:0E&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:7E:40:CE&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:B6:E0:5E&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:39:54&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B6:2A:59&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:00:1C:E9&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:B6:E0:5E&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:23:7F:D7&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:C4:7E:5A&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:99:8E:87&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:D2:2D:27&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:B4:AF:01&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:C3:C0:F9&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:E5:0F&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:00:3C:4D&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:90:DF&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:91:B3:2F&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:18:6F:AB&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:00:3A:B6&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:00:3C:4D&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:B4:EC:96&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:C2:78:C5&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.139/play/live.php?mac=00:1A:79:E2:03:53&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:C1:3E:2F&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=00:1A:79:00:3A:FA&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:32:C4:16&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:56:02:A1&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:7B:F8:DC&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:FB:60:33&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B6:C1:BA&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B5:AD:28&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:AC:86:B6&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:B6:F1:74&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:2C:3C&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:C4:7E:5A&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1B:79:03:17:77&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:45:58:1C&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:7E:40:CE&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1B:79:F9:04:90&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:01:90:A2&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B6:E2:FF&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.139/play/live.php?mac=00:1A:79:00:3A:FA&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:A6:D8:F8&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:4D:33:A7&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B4:AF:01&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B4:F3:87&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B4:AD:B6&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.139/play/live.php?mac=00:1B:79:20:1B:4C&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B6:5F:F0&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:B3:A7:01&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:25:4E:4A&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:AD:28&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:10:71:96&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:91:B3:2F&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:C5:72:1E&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:AA:3B:F4&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:B4:F3:87&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:73:3C:14&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:2C:3C&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B6:C1:BA&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:01:65:3E&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:B3:10:FF&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:9F:6F&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:3C:B4:05&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:00:1F:B4&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B4:AD:B6&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:D8:AC:67&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:08:4C:2E&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:BF:45:E3&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:36:24:CB&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D5:5D:8D&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:74:AB:67&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:A5:9A:96&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:AD:28&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:B6:C1:BA&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:02:3A:95&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:AC:B6:82&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.139/play/live.php?mac=00:1A:79:00:E5:0F&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B9:FD:22&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:FB:4E:A2&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:3C:B4:05&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:AC:B6:82&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:B5:4F:E8&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D2:2D:27&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:29:8C:55&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:73:42:4B&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:7D:D3:33&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:FB:51:24&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:18:6F:AB&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=A0:BB:3E:01:90:7E&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:2C:3C&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:73:16:0E&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:04:A6:66&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:6D:8E:34&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:91:6F:1A&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:E7:94:8A&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:77:01:8C&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:BF:45:E3&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:62:64:30&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:B3:10:FF&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:6C:71:45&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:00:24:57&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:FB:60:33&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B9:FD:22&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:00:24:DB&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:85:5C:6E&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:D4:72:7B&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:5E:F7:47&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:79:AB:6D&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:E7:0F:65&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:08:4D:55&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:B6:E0:5E&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:08:B0:B4&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:32:C3:94&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:BC:90:A4&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:24:7A:F7&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:BF:1C:9A&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:31:1D&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:0A:4E:EE&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:00:29:F2&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B2:80:57&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:B6:C5:60&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=A0:BB:3E:04:A4:CF&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:AC:86:B6&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B6:C5:48&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.139/play/live.php?mac=00:1A:79:00:3A:FA&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:3C:B4:05&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:6B:B1:65&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B6:F1:74&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:00:24:DB&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:37:61:61&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=00:1A:79:0C:26:4B&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:39:54&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:24:76:F8&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:FB:60:33&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:D4:72:7B&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:29:8C:55&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.137/play/live.php?mac=00:1B:79:F9:62:A6&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=A0:BB:3E:1E:D5:42&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:37:61:61&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:79:AB:6D&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:6C:71:45&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B5:6C:66&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:24:76:F8&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:FB:51:24&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:3C:C3&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:E6:7C:FF&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:BC:92:ED&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:99:8E:87&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:C3:C0:F9&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:00:1D:06&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:B6:C1:BA&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:56:02:A1&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:00:39:54&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:32:C3:F5&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:DD:F7:24&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:91:B3:2F&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:04:A6:66&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:99:8E:87&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:B4:F3:87&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:BC:92:ED&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:32:39:35&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:23:7F:D7&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:96:6F&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:BC:92:ED&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:6F:5B:8F&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:91:B3:2F&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:A5:9A:96&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:FB:4E:A2&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:18:17:D5&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:CB:38:8A&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:3C:C3&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:18:6F:AB&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:00:18:F4&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:0E:A6&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:B6:C4:CC&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:FB:60:33&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B6:5F:5E&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:CF:72:AB&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:04:04:80&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:08:B0:B4&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:02:3A:95&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:C2:78:C5&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:00:14:DA&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:00:1D:06&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:98:4F:AB&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:3A:5D&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:BB:F9:2F&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:08:4C:2E&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:23:7F:D7&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:23:7F:D7&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:FB:4E:A2&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:B2:A0:62&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:00:1F:B4&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:24:7B:00&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:90:DF&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:AD:28&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.139/play/live.php?mac=00:1A:79:00:3A:FA&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:3C:B4:05&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.139/play/live.php?mac=00:1A:79:B0:AB:CF&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:31:1D&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:18:17:D5&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:34:A9:E4&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:B8:6A:A6&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:37:FD&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:2D:A1:C4&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:62:64:30&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:9F:6F&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D2:B9:31&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B6:C4:AA&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:2C:3C&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:9C:3E:67&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.188/play/live.php?mac=00:1A:79:00:24:DB&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:2D:A1:C4&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:BB:37:6A&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:C4:7E:5A&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:BF:F0:B6&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:C3:C0:F9&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:2C:01:21&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:03:AB:67&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:C4:75:7F&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:45:58:1C&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B3:2F:1A&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:77:B8:89&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:A1:FC:B0&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:D2:2D:27&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:99:8E:87&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:FB:67:C6&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:00:20:42&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:BF:9E:25&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:18:17:D5&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:24:7B:00&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:00:3D:0D&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:A8:F8:30&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:23:25:35&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:32:C3:F5&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:A1:FC:B0&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D2:B9:31&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B6:C5:48&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:03:AB:67&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:E7:94:8A&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:23:25:35&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:00:2C:3C&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:00:18:59&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B6:48:35&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:C5:72:1E&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B7:85:59&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B6:DD:6F&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:C5:72:1E&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:0C:26:4B&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:B5:96:6F&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:00:23:E6&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:80:82:0C&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1B:79:F9:62:A6&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:B6:C5:48&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:2D:A1:C4&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B6:5F:F0&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:BD:C5:BA&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:B6:29:1A&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:D2:2D:27&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:A1:FC:B0&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:3C:B4:05&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:C5:72:1E&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:99:8E:87&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:B6:E6:D4&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:B6:E2:FF&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1B:79:19:71:77&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:7E:77:5D&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:00:45:84&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.144/play/live.php?mac=00:1A:79:C7:0F:E0&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:FB:4E:A2&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:FB:67:C6&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:B6:DD:6F&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:00:1D:F4&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:B0:6C:13&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B5:6C:66&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:08:B0:B4&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:00:3B:7B&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:91:B3:2F&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:9F:6F&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:B9:A8:8C&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:B6:29:1A&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.184/play/live.php?mac=00:1A:79:B5:4F:E8&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:CC:C2:D2&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:7E:40:CE&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:6F:5B:8F&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:37:61:61&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:DD:F7:24&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:BC:90:A4&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:D2:B9:31&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:CB:38:8A&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:99:8E:87&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.45/play/live.php?mac=00:1A:79:B5:0E:A6&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:A6:D8:F8&stream=692587&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.176/play/live.php?mac=00:1B:79:19:71:77&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.137/play/live.php?mac=00:1A:79:E5:C3:CA&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:05:E3:AA&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:73:42:4B&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:82:73:0E&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:80:9E:DB&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:B6:C1:BA&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:F1:AB:29&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:24:76:F8&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:FB:61:08&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.137/play/live.php?mac=00:1A:79:29:8C:55&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:C5:72:1E&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:FB:67:C6&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:24:7A:F7&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:7C:4F:39&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:C0:51:9A&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:79:AB:6D&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:FB:61:08&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:BC:92:ED&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:00:1D:F4&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:98:4F:AB&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:B5:AD:28&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:B6:29:1A&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:7B:F8:DC&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:1C:09:58&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:B5:49:6C&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=00:1A:79:FB:51:24&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:45:58:1C&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:B6:C8:BD&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.137/play/live.php?mac=00:1B:79:F9:62:A6&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:00:1C:E9&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:A1:F8:D5&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B6:C5:48&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:C5:72:1E&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.139/play/live.php?mac=A0:BB:3E:04:A6:66&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:C4:75:7F&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:03:AB:67&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BE:8F:2F&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:04:04:80&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:C4:7E:5A&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B5:49:6B&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:7E:40:CE&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:BE:71:6B&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:3C:C3&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI SPORT UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B7:85:59&stream=601798&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:B2:80:57&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:00:1C:E9&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD
+http://103.176.90.139/play/live.php?mac=00:1B:79:20:1B:4C&stream=691401&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:23:7F:D7&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://103.176.90.176/play/live.php?mac=00:1A:79:B6:5F:5E&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:08:B0:B4&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.185/play/live.php?mac=00:1A:79:B6:C5:60&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:BC:90:DF&stream=691378&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:B6:48:3A&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:24:98:BD&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:CB:5F:25&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:13:05:A8&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:7E:40:CE&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B4:F3:87&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.45/play/live.php?mac=00:1B:79:47:6A:A7&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.39/play/live.php?mac=A0:BB:3E:2D:A1:C4&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:98:4F:AB&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.186/play/live.php?mac=00:1A:79:54:39:7D&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:BD:C5:BA&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:37:FD&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:00:18:59&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://185.80.197.45/play/live.php?mac=00:1A:79:C4:75:7F&stream=691400&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:B5:4C:AE&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.176/play/live.php?mac=00:1A:79:B8:6A:A6&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.39/play/live.php?mac=00:1A:79:FB:61:08&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.144/play/live.php?mac=00:1A:79:CB:5F:25&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:DD:F7:24&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.189/play/live.php?mac=00:1A:79:77:5D:F1&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://103.176.90.144/play/live.php?mac=00:1A:79:34:62:66&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 4K
+http://103.176.90.137/play/live.php?mac=00:1A:79:29:8C:55&stream=692603&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI PREMIUM UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:24:98:BD&stream=691379&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B3:10:FF&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:2C:01:21&stream=602261&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.183/play/live.php?mac=00:1A:79:A1:F8:D5&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.144/play/live.php?mac=A0:BB:3E:04:04:80&stream=692383&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT 4K
+http://103.176.90.176/play/live.php?mac=00:1A:79:B3:2F:1A&stream=691344&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI 1 UHD
+http://103.176.90.182/play/live.php?mac=00:1A:79:85:B6:72&stream=602277&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI 1 UHD 4K NM
+http://185.80.197.45/play/live.php?mac=A0:BB:3E:03:83:35&stream=1948617&extension=ts
+#EXTINF:-1 group-title="4K_UHD",RAI SPORT UHD
+http://185.80.197.39/play/live.php?mac=00:1A:79:00:37:FD&stream=691345&extension=ts
+#EXTINF:-1 group-title="4K_UHD",IT - RAI PREMIUM UHD
+http://103.176.90.180/play/live.php?mac=00:1A:79:32:39:35&stream=602261&extension=ts
